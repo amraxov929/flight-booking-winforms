@@ -1,0 +1,5 @@
+İstanbul,Ankara,1500
+İstanbul,İzmir,1300
+Ankara,İstanbul,1500
+Kastamonu,Samsun,1000
+Konya,Batumi,4000
